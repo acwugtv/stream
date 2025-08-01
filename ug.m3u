@@ -1,0 +1,3 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="ACWugTV.ug",ACW UG TV (720p)
+http://194.163.172.139:8080/hls/stream.m3u8
